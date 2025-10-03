@@ -15,9 +15,9 @@ const AuthPage = () => {
   const [loading, setLoading] = useState(false);
 
   const [loginForm, setLoginForm] = useState({
-    email: '',
-    password: '',
-    role: ''
+    email: 'raj@student.com',
+    password: 'password123',
+    role: 'student'
   });
 
   const [signupForm, setSignupForm] = useState({
