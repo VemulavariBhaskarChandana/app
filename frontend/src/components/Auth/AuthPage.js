@@ -80,6 +80,8 @@ const AuthPage = () => {
         title: "Signup Successful",
         description: `Welcome, ${result.user.name}!`
       });
+      // Navigate to dashboard after successful signup
+      navigate('/dashboard');
     } else {
       toast({
         title: "Signup Failed",
