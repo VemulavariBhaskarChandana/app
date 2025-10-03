@@ -108,8 +108,8 @@ const AuthPage = () => {
           <div className="mx-auto w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center mb-4">
             <GraduationCap className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">ExamPrep Pro</h1>
-          <p className="text-gray-600">Your coaching institute's exam preparation platform</p>
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">TechSkill Pro</h1>
+          <p className="text-gray-600">Your computer training center's assessment platform</p>
         </div>
 
         <Tabs defaultValue="login" className="space-y-6">
