@@ -13,6 +13,7 @@ import { useToast } from '../../hooks/use-toast';
 const AuthPage = () => {
   const { login, signup } = useAuth();
   const { toast } = useToast();
+  const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
 
   const [loginForm, setLoginForm] = useState({
