@@ -37,20 +37,30 @@ export const mockUsers = {
   teachers: [
     {
       id: 'teacher1',
-      name: 'Dr. Anita Verma',
-      email: 'anita@teacher.com',
+      name: 'Mr. Vikash Kumar',
+      email: 'vikash@teacher.com',
       role: 'teacher',
-      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=anita',
-      subject: 'Mathematics',
-      studentsCount: 156,
-      testsCreated: 28
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=vikash',
+      subject: 'Web Development',
+      studentsCount: 85,
+      testsCreated: 18
+    },
+    {
+      id: 'teacher2',
+      name: 'Ms. Neha Gupta',
+      email: 'neha@teacher.com',
+      role: 'teacher',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=neha',
+      subject: 'Python Programming',
+      studentsCount: 92,
+      testsCreated: 22
     }
   ],
   admins: [
     {
       id: 'admin1',
       name: 'Admin User',
-      email: 'admin@institute.com',
+      email: 'admin@trainingcenter.com',
       role: 'admin',
       avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=admin'
     }
