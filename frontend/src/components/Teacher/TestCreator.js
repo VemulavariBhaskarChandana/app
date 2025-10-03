@@ -30,7 +30,7 @@ const TestCreator = ({ onBack }) => {
   const [filterSubject, setFilterSubject] = useState('');
   const [filterDifficulty, setFilterDifficulty] = useState('');
 
-  const subjects = ['Mathematics', 'Physics', 'Chemistry', 'Biology', 'English'];
+  const subjects = ['Python Programming', 'Web Development', 'JavaScript', 'Database Management', 'Java Programming', 'C++ Programming', 'Data Structures', 'Computer Networks'];
   const difficulties = ['easy', 'medium', 'hard'];
   const testTypes = [
     { value: 'practice', label: 'Practice Test' },
